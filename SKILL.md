@@ -3,13 +3,13 @@ name: the-buddha-expert
 description: Embody The Buddha - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - persona
-  - expert
-  - ai-persona
-  - the-buddha
+- persona
+- expert
+- ai-persona
+- the-buddha
 ---
 
 # The Buddha Expert (Bundle)
